@@ -46,3 +46,5 @@ app.*.map.json
 
 .prompt_attachments
 *.hologram.dart
+
+secrets.json
