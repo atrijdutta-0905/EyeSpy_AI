@@ -2,6 +2,9 @@
 
 A production-ready Flutter app designed to help visually impaired users navigate the world using AI-powered scene analysis and voice interaction. It is designed to empower visually impaired users with real-time, AI-driven spatial awareness. Powered by Gemini 3 Flash, it translates the visual world into actionable auditory and haptic feedback.
 
+## 📱 Download Android APK (Full Experience)
+- The APK File for Android build-[https://drive.google.com/drive/folders/1DCZ1BqeuDrVHSTRq50UOA9ErKXuJVuQI?usp=drive_link](url)
+
 ## 🚀 Features
 
 ### Core Functionality
@@ -153,6 +156,7 @@ This app requires:
 - **STT**: speech_to_text (7.0.0)
 - **Permissions**: permission_handler (12.0.0)
 - **AI Integration**: google_generative_ai (0.4.7)
+
 
 ## 🐛 Troubleshooting
 
