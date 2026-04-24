@@ -5,6 +5,13 @@ A production-ready Flutter app designed to help visually impaired users navigate
 ## 📱 Download Android APK (Full Experience)
 - The APK File for Android build-[https://drive.google.com/drive/folders/1DCZ1BqeuDrVHSTRq50UOA9ErKXuJVuQI?usp=drive_link](url)
 
+## Web App URL(Firebase Hosting)(UI Preview)
+-https://gen-lang-client-0367442360.web.app/
+
+## Disclaimer
+-"Our solution is optimized for Android Mobile Hardware to ensure real-time portable safety for the visually impaired. The Web Link is a cross-platform preview of our UI. Web version may have audio restrictions or problems in gesture controlled AI response due to browser security policies and restrictions in hardware access. For the full high-speed user experience with voice, camera and AI response controlled by gestures, we recommend the Android APK."
+
+
 ## 🚀 Features
 
 ### Core Functionality
